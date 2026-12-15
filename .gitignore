@@ -1,6 +1,12 @@
 *.class
 
-# Package Files #
-dist/*.jar
-dist/*.war
-dist/*.ear
+# Maven #
+target/
+
+# IDE #
+.classpath
+.project
+.settings/
+.idea/
+*.iml
+.vscode/

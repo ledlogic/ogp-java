@@ -27,7 +27,7 @@ public class OpenGraphElementsTest {
 		String fn3 = "/html/test-0003.html";
 		URL url3 = this.getClass().getResource(fn3);
 		File file3 = new File(url3.getFile());
-		String html3 = FileUtils.readFileToString(file3, "UTF-8");
+		String html3 = FileUtils.readFileToString(file3, "UTF-8").replace("\r\n", "\n");
 		
 		OpenGraphElements elements = new OpenGraphElements();
 		elements.addMeta(FacebookProperty.APP_ID, "YOUR-APP-ID");
@@ -48,7 +48,7 @@ public class OpenGraphElementsTest {
 		String fn4 = "/html/test-0004.html";
 		URL url4 = this.getClass().getResource(fn4);
 		File file4 = new File(url4.getFile());
-		String html4 = FileUtils.readFileToString(file4, "UTF-8");
+		String html4 = FileUtils.readFileToString(file4, "UTF-8").replace("\r\n", "\n");
 		
 		OpenGraphElements elements = new OpenGraphElements();
 		elements.addMeta(BasicProperty.TITLE, "Open Graph protocol");

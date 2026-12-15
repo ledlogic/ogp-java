@@ -21,7 +21,7 @@ public class OpenGraphParserTest {
 		String fn1 = "/html/test-0001.html";
 		URL url1 = this.getClass().getResource(fn1);
 		File file1 = new File(url1.getFile());
-		String html1 = FileUtils.readFileToString(file1, "UTF-8");
+		String html1 = FileUtils.readFileToString(file1, "UTF-8").replace("\r\n", "\n");
 		OpenGraphParser ogp = new OpenGraphParser();
 		OpenGraphElements elements = ogp.parseHtml(html1);
 		Assert.assertEquals(4, elements.size());
@@ -35,7 +35,7 @@ public class OpenGraphParserTest {
 		String fn2 = "/html/test-0002.html";
 		URL url2 = this.getClass().getResource(fn2);
 		File file2 = new File(url2.getFile());
-		String html2 = FileUtils.readFileToString(file2, "UTF-8");
+		String html2 = FileUtils.readFileToString(file2, "UTF-8").replace("\r\n", "\n");
 		Assert.assertTrue(StringUtils.isNotBlank(html2));
 		Assert.assertEquals(html2, outer);
 	}
@@ -45,7 +45,7 @@ public class OpenGraphParserTest {
 		String fn5 = "/html/test-0005.html";
 		URL url5 = this.getClass().getResource(fn5);
 		File file5 = new File(url5.getFile());
-		String html5 = FileUtils.readFileToString(file5, "UTF-8");
+		String html5 = FileUtils.readFileToString(file5, "UTF-8").replace("\r\n", "\n");
 		OpenGraphParser ogp = new OpenGraphParser();
 		OpenGraphElements elements = ogp.parseHtml(html5);
 		Assert.assertEquals(6, elements.size());
@@ -68,7 +68,7 @@ public class OpenGraphParserTest {
 		String fn5 = "/html/test-0006.html";
 		URL url5 = this.getClass().getResource(fn5);
 		File file5 = new File(url5.getFile());
-		String html5 = FileUtils.readFileToString(file5, "UTF-8");
+		String html5 = FileUtils.readFileToString(file5, "UTF-8").replace("\r\n", "\n");
 		OpenGraphParser ogp = new OpenGraphParser();
 		OpenGraphElements elements = ogp.parseHtml(html5);
 		Assert.assertEquals(9, elements.size());
